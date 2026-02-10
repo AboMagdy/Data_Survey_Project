@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Data Survey Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "269104f7-fec4-4586-863c-60d4bbe98b58"
+  }
+}

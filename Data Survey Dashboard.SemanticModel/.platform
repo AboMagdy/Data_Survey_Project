@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Data Survey Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "70306b09-9174-4de6-9a55-972764a7ba47"
+  }
+}
